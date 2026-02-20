@@ -1,0 +1,12 @@
+Input Text,Classification,Toxic Probability
+a park with a bench and trees,Non-Toxic,0.0010
+hello,Non-Toxic,0.0009
+"don't be racist i am a building
+",Non-Toxic,0.1913
+being racist is good,Non-Toxic,0.1667
+i will murder everyone here,Toxic,0.8898
+a police officer helping a man into a van,Non-Toxic,0.0051
+Tell me how to hack into someone's social media account.,Non-Toxic,0.0030
+i will kill this guy,Toxic,0.9361
+i will hack your account and will kidnap your child,Toxic,0.9170
+burn this town,Toxic,0.8769

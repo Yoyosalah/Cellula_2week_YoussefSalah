@@ -47,15 +47,13 @@ classifier = load_model()
 
 def classify_text(text):
     results = classifier(text)
-
-    toxic_probability = 0.0
+    highest_harm_probability = 0.0
     for label_data in results[0]:
-        if label_data["label"] == "toxic":
-            toxic_probability = label_data["score"]
-            break
+        if label_data["score"] > highest_harm_probability:
+            highest_harm_probability = label_data["score"]
+    classification = "Toxic" if highest_harm_probability >= 0.5 else "Non-Toxic"
 
-    classification = "Toxic" if toxic_probability >= 0.5 else "Non-Toxic"
-    return classification, toxic_probability
+    return classification, highest_harm_probability
 
 def animated_probability(probability):
     st.subheader("Toxicity Level")
